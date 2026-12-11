@@ -1,12 +1,21 @@
 sourcecode:
   type: git
   location:
-    origin: https://github.com/32taylorc-spec/Atmos.git
-    commit_sha: 1e00e35a3a180f6ddda7e662b532522e2cd0d7b8
+    origin: https://github.com/Z3R0devgit/Atmos.git
+    commit_sha: 451662688700634b401a4feb6b3cffdc6c0c0007
 category: clocks
-short_description: "A simple clock "
-description: A simple clock with different fonts, a press on the top button for weather and another press for split view
-changelog: Easy weather using your IP approxamation (fallback is NY)
+short_description: "A clock with five layouts and weather for your selected city."
+description: |
+  Atmos is a clock with five layouts and weather for the selected city, defaulting to Lexington, Kentucky.
+  Weather forecasts from Open-Meteo (api.open-meteo.com) use the selected city's coordinates and timezone.
+  City search sends the name entered on the bar to Open-Meteo's geocoding service
+  (geocoding-api.open-meteo.com). The selected city is saved on the device.
+controls:
+  start: "Short press: change view. Long press: open city search; in search, run the search."
+  encoder: "On the clock view, turn to change clock layout. In city search, turn to choose a letter or result."
+  ok: "Short press: change view. In city search, press to add a letter or choose the highlighted city."
+  back: "In city search, delete a letter, clear results, or exit search. Otherwise, stop the app."
+changelog: "First release. Weather defaults to Lexington, Kentucky; city search lets you select and save another city."
 screenshots:
   - screenshots/front-1.png
   - screenshots/front-2.png
